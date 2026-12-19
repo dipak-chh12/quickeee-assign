@@ -37,6 +37,20 @@ A responsive 5-screen D2C storefront and checkout experience built for the **Qui
    - Animated confirmation checkmark, unique order ID (`SLQ-XXXXXX`), payment method, timestamp, estimated delivery date, and itemized summary.
    - **Download receipt** (`.txt` download + copyable modal), **Share order details**, and **Continue shopping** (clears bag and active coupon).
 
+## Project Structure
+
+```text
+├── public/images/          # Studio product photography & editorial hero image
+├── src/
+│   ├── components/         # Header, Footer, Layout, Toast, WishlistDrawer
+│   ├── data/               # 12 products, 5 coupons, mock addresses & banks
+│   ├── pages/              # 5 screens: ProductListing, ShoppingBag, CouponsOffers, CheckoutPayment, OrderSuccess
+│   ├── store/              # Zustand store with localStorage persistence & computeBagTotals
+│   └── utils/              # Indian Rupee formatting, discount math & card network detection
+├── THOUGHT_PROCESS.md      # Design direction, trade-offs & future improvements
+└── vercel.json             # Optional SPA rewrite config if needed
+```
+
 ## Setup & Local Development
 
 ```bash
@@ -50,6 +64,8 @@ Build for production:
 npm run build
 npm run preview
 ```
+
+> See [THOUGHT_PROCESS.md](./THOUGHT_PROCESS.md) for the design direction, architectural trade-offs, and planned improvements.
 
 ---
 Made with ❤️ by Dipak
